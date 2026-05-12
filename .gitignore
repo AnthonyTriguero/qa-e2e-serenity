@@ -1,0 +1,19 @@
+﻿# Gradle
+.gradle/
+build/
+
+# Maven / Serenity output
+target/
+
+# Java
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
